@@ -1,0 +1,6 @@
+{
+  "name": "Sekolah Bina Bangsa Mandiri",
+  "description": "Profil Sekolah Yayasan Bina Bangsa Mandiri (SMP, SMA, dan SMK) di Cikeas & Wanaherang, Gunung Putri, Kabupaten Bogor — IMTAQ, IPTEK, MANDIRI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
